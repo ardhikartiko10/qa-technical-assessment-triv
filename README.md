@@ -79,6 +79,7 @@ mvn clean test
 - Terdapat keterbatasan perangkat Android fisik, sehingga pengujian dilakukan menggunakan Android Emulator
 - Proses verifikasi PIN Email maupun PIN Aplikasi masih membutuhkan input manual
 - Beberapa locator dan konfigurasi timeout masih perlu disesuaikan untuk meningkatkan stabilitas automation
+- Beberapa akun yang sudah dibuat daftar, terkena "User Blocked" dan nomor yang sudah diinputkan pada Register menjadi nomor yang dianggap terdaftar meskipun user tersebut belum selesai Register
 
 ---
 
