@@ -1,5 +1,7 @@
 # TRIV Mobile Automation Testing
 
+VIDEO EVIDENCE RUNNING AUTOMATION APPIUM : https://drive.google.com/file/d/1POQhhYwHfPCzKtEaHEWCVnruB2h5_xg0/view?usp=sharing
+
 ## 1. Deskripsi Project
 Project ini merupakan automation testing untuk aplikasi Android TRIV, khususnya pada fitur Login dan Register. Automation dibuat menggunakan Java, Appium, Cucumber, dan Maven dengan pendekatan Page Object Model (POM)
 
