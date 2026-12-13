@@ -23,8 +23,3 @@
 | LOG-003 | Reject invalid Login credentials | Passed | All scenario steps passed. | [Reject_invalid_Login_credentials.png](reports/screenshots/Reject_invalid_Login_credentials.png) |
 | LOG-002 | Login with valid registered account | Blocked | Login blocked: login.userBlocked popup appeared before TRIV PIN entry. | [Login_with_valid_registered_account.png](reports/screenshots/Login_with_valid_registered_account.png) |
 
-## Notes
-
-- Results include scenarios executed in this Cucumber run; LOG-002 is marked Blocked when the `login.userBlocked` popup is observed.
-- See `reports/cucumber.html` for the complete Cucumber report.
-- Screenshot links refer to screenshots captured for each scenario in this run.
